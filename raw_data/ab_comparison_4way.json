@@ -1,0 +1,197 @@
+{
+  "created": "2026-12-19 02:11:41",
+  "V3.1": {
+    "mean_5_unbiased_ood_bpb": 1.2542,
+    "ood_breakdown": {
+      "zh_prose_c3_indep": 1.302,
+      "zh_wiki_clean": 1.4796,
+      "zh_math_logic": 1.0494,
+      "code_modern": 1.3742,
+      "en_math": 1.0657,
+      "zh_edu_legacy_biased": 1.1428,
+      "mean_5_unbiased": 1.2542
+    },
+    "core_m2_cf_byte": 0.14326,
+    "mean_m4_correct_prob": 0.34274,
+    "humaneval_pass_at_1": 0.04878,
+    "mbpp_pass_at_1": 0.03333,
+    "mbpp_ast_valid": 0.89333,
+    "Unbiased_OOD_Composite": -0.51115,
+    "mcq_m2": {
+      "cmmlu_zh": 29.42,
+      "chid_zh": 58.38,
+      "c3_zh": 37.0,
+      "ceval_zh": 20.68,
+      "arc_easy": 36.25,
+      "hellaswag": 32.75
+    }
+  },
+  "V4.1": {
+    "mean_5_unbiased_ood_bpb": 1.2948,
+    "ood_breakdown": {
+      "zh_prose_c3_indep": 1.3529,
+      "zh_wiki_clean": 1.5304,
+      "zh_math_logic": 1.0559,
+      "code_modern": 1.4849,
+      "en_math": 1.0499,
+      "zh_edu_legacy_biased": 1.1271,
+      "mean_5_unbiased": 1.2948
+    },
+    "core_m2_cf_byte": 0.15555,
+    "mean_m4_correct_prob": 0.34071,
+    "humaneval_pass_at_1": 0.03659,
+    "mbpp_pass_at_1": 0.01333,
+    "mbpp_ast_valid": 0.58,
+    "Unbiased_OOD_Composite": -0.529755,
+    "mcq_m2": {
+      "cmmlu_zh": 28.5,
+      "chid_zh": 52.12,
+      "c3_zh": 39.67,
+      "ceval_zh": 29.96,
+      "arc_easy": 37.25,
+      "hellaswag": 32.5
+    }
+  },
+  "V5_PilotA": {
+    "mean_5_unbiased_ood_bpb": 1.1849,
+    "ood_breakdown": {
+      "zh_prose_c3_indep": 1.2275,
+      "zh_wiki_clean": 1.3226,
+      "zh_math_logic": 0.9887,
+      "code_modern": 1.3527,
+      "en_math": 1.0329,
+      "zh_edu_legacy_biased": 1.0675,
+      "mean_5_unbiased": 1.1849
+    },
+    "core_m2_cf_byte": 0.18362,
+    "mean_m4_correct_prob": 0.36443,
+    "humaneval_pass_at_1": 0.0122,
+    "mbpp_pass_at_1": 0.03333,
+    "mbpp_ast_valid": 0.86667,
+    "Unbiased_OOD_Composite": -0.472427,
+    "mcq_m2": {
+      "cmmlu_zh": 29.58,
+      "chid_zh": 62.12,
+      "c3_zh": 37.17,
+      "ceval_zh": 27.0,
+      "arc_easy": 40.0,
+      "hellaswag": 36.75
+    }
+  },
+  "V5_PilotB": {
+    "mean_5_unbiased_ood_bpb": 1.1864,
+    "ood_breakdown": {
+      "zh_prose_c3_indep": 1.2099,
+      "zh_wiki_clean": 1.3397,
+      "zh_math_logic": 0.9956,
+      "code_modern": 1.3531,
+      "en_math": 1.0338,
+      "zh_edu_legacy_biased": 1.0798,
+      "mean_5_unbiased": 1.1864
+    },
+    "core_m2_cf_byte": 0.19955,
+    "mean_m4_correct_prob": 0.36845,
+    "humaneval_pass_at_1": 0.0061,
+    "mbpp_pass_at_1": 0.01333,
+    "mbpp_ast_valid": 0.86,
+    "Unbiased_OOD_Composite": -0.471587,
+    "pro_8dim": {
+      "pos_loss": {
+        "0-512": 3.3344,
+        "512-1024": 3.4204,
+        "1024-2048": 3.0761
+      },
+      "mean_token_entropy": 3.404,
+      "greedy_mean_rep4": 74.2,
+      "sample_distinct_2": 0.65,
+      "sample_distinct_4": 0.76,
+      "icl_0shot_logp": -4.993,
+      "icl_3shot_logp": -3.375,
+      "icl_gain": 1.618,
+      "greedy_probes": [
+        {
+          "tag": "生活物理常识",
+          "rep4": 70.7,
+          "text": "冰镇可乐的冰水里含有大量的冰糖，冰糖的冰糖水会溶解在冰水中，冰糖水会溶解在冰水中，冰糖水会溶解在冰水中，冰糖水会溶解在冰水中，冰糖水会溶解在冰水中，冰糖水会溶解在冰水中，冰糖水会溶解在冰水中，冰糖水会溶解在冰"
+        },
+        {
+          "tag": "日常健康常识",
+          "rep4": 85.4,
+          "text": "使用酒精擦拭手指，然后用清水冲洗手指，然后用清水冲洗手指，然后用清水冲洗手指，然后用清水冲洗手指，然后用清水冲洗手指，然后用清水冲洗手指，然后用清水冲洗手指，然后用清水冲洗手指，然后用清水冲洗手指，然后用清水冲洗手指，然后用清水冲洗手指，然后"
+        },
+        {
+          "tag": "历史地理常识",
+          "rep4": 90.2,
+          "text": "一系列措施，包括废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除分封制、废除"
+        },
+        {
+          "tag": "成语语境补全",
+          "rep4": 25.6,
+          "text": "“天上地下，人上地下”的道理。\n“天上地下，人上地下”这句古语，在《周易》中得到了生动的诠释，也正是因为这句话，才让《周易》成为“天上地下，人上地下”的经典之作。\n《周易》的“天上地下，人上地下”是《周易》的精髓，也是《周易》的"
+        },
+        {
+          "tag": "日常叙事对话",
+          "rep4": 78.0,
+          "text": "我买了一块，你看，这苹果卖了多少钱？摊主说：我买了一块，你看，这苹果卖了多少钱？摊主说：我买了一块，你看，这苹果卖了多少钱？摊主说：我买了一块，你看，这苹果卖了多少钱？摊主说：我买了一块，你看，这苹果卖了多少钱"
+        },
+        {
+          "tag": "科普因果解释",
+          "rep4": 80.5,
+          "text": "天空的蓝色是蓝色的，而天空的蓝色是橙色的。天空的蓝色是蓝色的，而天空的蓝色是蓝色的。天空的蓝色是蓝色的，而天空的蓝色是蓝色的。天空的蓝色是蓝色的，而天空的蓝色是蓝色的。天空的蓝色是蓝色的，而天空的蓝色是蓝色的。天空的蓝色是蓝色的，而天空的"
+        },
+        {
+          "tag": "基础英文常识",
+          "rep4": 80.5,
+          "text": " is 100 degrees Celsius. The boiling point of water is 100 degrees Celsius. The boiling point of water is 100 degrees Celsius. The boiling point of water is 100 degrees Celsius. The boiling point of water is 100 degrees Celsius. The boiling point of water is 100"
+        },
+        {
+          "tag": "中文基础逻辑",
+          "rep4": 82.9,
+          "text": "，小白是喜欢吃鱼的，而小白是喜欢吃鱼的，那么小白是喜欢吃鱼的，那么小白是喜欢吃鱼的，那么小白是喜欢吃鱼的，那么小白是喜欢吃鱼的，那么小白是喜欢吃鱼的，那么小白是喜欢吃鱼的，那么小白是喜欢吃鱼的，那么小白是"
+        }
+      ],
+      "temp0.7_probes": [
+        {
+          "tag": "生活物理常识",
+          "text": "冰镇可乐的味道很好闻，里面的冰水不能直接喝，只能喝在冰上喝。冰镇可乐的冰水还可以喝，用冰水泡泡可以喝，泡了以后会有冰水在里面冒出来，喝的时候冰水会冒出来，喝的时候冰水会冒出来，喝的时候冰水会冒出来，喝的时候冰水会冒出来，喝的时候冰水会冒出来，"
+        },
+        {
+          "tag": "日常健康常识",
+          "text": "让患处保持湿润，再换另一侧。如果患处比较干燥，也可以选择使用酒精擦拭。酒精会刺激神经，而酒精会刺激神经，因此建议使用止痛剂。 如果患处比较干燥，可以换另一侧，但要注意保持干燥，以免伤到神经根。如果患处比较干燥，可以选择使用甘草，酸奶，茶水等，这些方法都是可以的，"
+        },
+        {
+          "tag": "历史地理常识",
+          "text": "一系列措施：统一度量衡，规定度量衡为“行”，规定度量衡的职责为“定岁”，度量衡的职能是“度民，以德服人”。实行统一的度量衡制度，标志着中国古代社会进入了统一的新时代。"
+        },
+        {
+          "tag": "成语语境补全",
+          "text": "“话得仔细，眼得仔细”！\n“呵呵，你这老家伙，真是太他妈有话说了吧！”余生皱着眉头，小心翼翼的说道。\n“什么话？你这老家伙，敢对老夫动手？”\n余生这话一出，老人的脸色瞬间一变，然后直接一脚踢在余生脸上，随后一脚踢在了余"
+        },
+        {
+          "tag": "日常叙事对话",
+          "text": "苹果可以卖1元，小面包可以卖2元。小明说：“我们先把苹果卖掉，然后去超市买水果。”摊主说：“我们先去买水果，然后把苹果卖掉。”小明说：“我们先把苹果卖掉，然后去超市买水果。”摊主说：“我们先把苹果卖掉，然后去超市买水果。”小明说：“我们先把苹果卖掉，然后去"
+        },
+        {
+          "tag": "科普因果解释",
+          "text": "这种现象在物理学的原理上是错的。由于在天空的遮挡下，宇宙中的行星在形成过程中，总是会受到日影的遮挡，这使得恒星在进入大气层时，就会发生一系列的衰变，然后这些衰变就会在星际空间的轨道上形成，从而在大气层中形成恒星。这是由于恒星在进入大气层时，因着太阳的引力而发生衰变，从而产生了恒星的表面温度"
+        },
+        {
+          "tag": "基础英文常识",
+          "text": " is 100 degrees Celsius. A boiling point of water at 100 degrees Celsius, if you're going to climb 100 degrees Celsius, you can climb 100 degrees Celsius for a very long time. It's a fairly high pressure, but it's actually a very low pressure, but I've seen it. I'm just going to bother you"
+        },
+        {
+          "tag": "中文基础逻辑",
+          "text": "，小白是喜欢吃鱼的，小白是喜欢吃鱼的，那么，小白一定是喜欢吃鱼的。\n小白喜欢吃鱼，小白喜欢吃鱼，那么，小白是喜欢吃鱼的，那么，小白是喜欢吃鱼的。\n小白喜欢吃鱼，小白喜欢吃鱼，那么，小白是喜欢吃鱼的，那么，小白是喜欢吃鱼的"
+        }
+      ]
+    },
+    "mcq_m2": {
+      "cmmlu_zh": 30.42,
+      "chid_zh": 69.12,
+      "c3_zh": 39.0,
+      "ceval_zh": 27.0,
+      "arc_easy": 40.5,
+      "hellaswag": 33.75
+    }
+  }
+}

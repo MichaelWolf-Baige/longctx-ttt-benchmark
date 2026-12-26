@@ -1,0 +1,194 @@
+{
+  "TTT_ON_c512": {
+    "all": {
+      "overall_nll": 3.6355,
+      "overall_ppl": 37.92,
+      "tok_per_sec": 24040.4,
+      "peak_vram_gb": 2.11,
+      "buckets": {
+        "0-2K": {
+          "nll": 3.5247,
+          "ppl": 33.95,
+          "n_docs": 24
+        },
+        "2K-4K": {
+          "nll": 3.6627,
+          "ppl": 38.96,
+          "n_docs": 24
+        },
+        "4K-8K": {
+          "nll": 3.6869,
+          "ppl": 39.92,
+          "n_docs": 24
+        },
+        "8K-16K": {
+          "nll": 3.6319,
+          "ppl": 37.78,
+          "n_docs": 24
+        },
+        "16K-32K": {
+          "nll": 3.2625,
+          "ppl": 26.11,
+          "n_docs": 12
+        }
+      }
+    },
+    "zh": {
+      "overall_nll": 4.0073,
+      "overall_ppl": 55.0,
+      "tok_per_sec": 24021.5,
+      "peak_vram_gb": 2.11,
+      "buckets": {
+        "0-2K": {
+          "nll": 3.9065,
+          "ppl": 49.72,
+          "n_docs": 12
+        },
+        "2K-4K": {
+          "nll": 4.0247,
+          "ppl": 55.96,
+          "n_docs": 12
+        },
+        "4K-8K": {
+          "nll": 4.062,
+          "ppl": 58.09,
+          "n_docs": 12
+        },
+        "8K-16K": {
+          "nll": 4.0009,
+          "ppl": 54.65,
+          "n_docs": 12
+        }
+      }
+    },
+    "en": {
+      "overall_nll": 3.2637,
+      "overall_ppl": 26.15,
+      "tok_per_sec": 24049.8,
+      "peak_vram_gb": 2.11,
+      "buckets": {
+        "0-2K": {
+          "nll": 3.143,
+          "ppl": 23.17,
+          "n_docs": 12
+        },
+        "2K-4K": {
+          "nll": 3.3006,
+          "ppl": 27.13,
+          "n_docs": 12
+        },
+        "4K-8K": {
+          "nll": 3.3118,
+          "ppl": 27.43,
+          "n_docs": 12
+        },
+        "8K-16K": {
+          "nll": 3.2629,
+          "ppl": 26.12,
+          "n_docs": 12
+        },
+        "16K-32K": {
+          "nll": 3.2625,
+          "ppl": 26.11,
+          "n_docs": 12
+        }
+      }
+    }
+  },
+  "TTT_OFF_causal_ctrl": {
+    "all": {
+      "overall_nll": 3.6344,
+      "overall_ppl": 37.88,
+      "tok_per_sec": 28306.7,
+      "peak_vram_gb": 2.02,
+      "buckets": {
+        "0-2K": {
+          "nll": 3.5241,
+          "ppl": 33.92,
+          "n_docs": 24
+        },
+        "2K-4K": {
+          "nll": 3.6616,
+          "ppl": 38.93,
+          "n_docs": 24
+        },
+        "4K-8K": {
+          "nll": 3.6857,
+          "ppl": 39.87,
+          "n_docs": 24
+        },
+        "8K-16K": {
+          "nll": 3.6306,
+          "ppl": 37.73,
+          "n_docs": 24
+        },
+        "16K-32K": {
+          "nll": 3.2614,
+          "ppl": 26.09,
+          "n_docs": 12
+        }
+      }
+    },
+    "zh": {
+      "overall_nll": 4.0064,
+      "overall_ppl": 54.95,
+      "tok_per_sec": 28290.2,
+      "peak_vram_gb": 2.02,
+      "buckets": {
+        "0-2K": {
+          "nll": 3.906,
+          "ppl": 49.7,
+          "n_docs": 12
+        },
+        "2K-4K": {
+          "nll": 4.0236,
+          "ppl": 55.9,
+          "n_docs": 12
+        },
+        "4K-8K": {
+          "nll": 4.0608,
+          "ppl": 58.02,
+          "n_docs": 12
+        },
+        "8K-16K": {
+          "nll": 3.9999,
+          "ppl": 54.59,
+          "n_docs": 12
+        }
+      }
+    },
+    "en": {
+      "overall_nll": 3.2624,
+      "overall_ppl": 26.11,
+      "tok_per_sec": 28314.9,
+      "peak_vram_gb": 2.02,
+      "buckets": {
+        "0-2K": {
+          "nll": 3.1423,
+          "ppl": 23.16,
+          "n_docs": 12
+        },
+        "2K-4K": {
+          "nll": 3.2997,
+          "ppl": 27.1,
+          "n_docs": 12
+        },
+        "4K-8K": {
+          "nll": 3.3107,
+          "ppl": 27.4,
+          "n_docs": 12
+        },
+        "8K-16K": {
+          "nll": 3.2612,
+          "ppl": 26.08,
+          "n_docs": 12
+        },
+        "16K-32K": {
+          "nll": 3.2614,
+          "ppl": 26.09,
+          "n_docs": 12
+        }
+      }
+    }
+  }
+}

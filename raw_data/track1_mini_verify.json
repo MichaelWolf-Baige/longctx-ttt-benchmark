@@ -1,0 +1,655 @@
+{
+  "methods": {
+    "Full_Attn_NTK8x": {
+      "all": {
+        "overall_nll": 5.3955,
+        "overall_ppl": 220.42,
+        "tok_per_sec": 34305.2,
+        "peak_vram_gb": 1.84,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.6569,
+            "ppl": 38.74,
+            "n_docs": 24
+          },
+          "2K-4K": {
+            "nll": 3.9076,
+            "ppl": 49.78,
+            "n_docs": 24
+          },
+          "4K-8K": {
+            "nll": 4.2031,
+            "ppl": 66.89,
+            "n_docs": 24
+          },
+          "8K-16K": {
+            "nll": 5.9463,
+            "ppl": 382.35,
+            "n_docs": 24
+          },
+          "16K-32K": {
+            "nll": 6.1548,
+            "ppl": 470.98,
+            "n_docs": 12
+          }
+        }
+      },
+      "zh": {
+        "overall_nll": 5.4884,
+        "overall_ppl": 241.87,
+        "tok_per_sec": 43076.7,
+        "peak_vram_gb": 1.47,
+        "buckets": {
+          "0-2K": {
+            "nll": 4.0143,
+            "ppl": 55.39,
+            "n_docs": 12
+          },
+          "2K-4K": {
+            "nll": 4.2364,
+            "ppl": 69.16,
+            "n_docs": 12
+          },
+          "4K-8K": {
+            "nll": 4.6172,
+            "ppl": 101.22,
+            "n_docs": 12
+          },
+          "8K-16K": {
+            "nll": 6.6057,
+            "ppl": 739.28,
+            "n_docs": 12
+          }
+        }
+      },
+      "en": {
+        "overall_nll": 5.3027,
+        "overall_ppl": 200.87,
+        "tok_per_sec": 31135.3,
+        "peak_vram_gb": 1.84,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.2995,
+            "ppl": 27.1,
+            "n_docs": 12
+          },
+          "2K-4K": {
+            "nll": 3.5788,
+            "ppl": 35.83,
+            "n_docs": 12
+          },
+          "4K-8K": {
+            "nll": 3.789,
+            "ppl": 44.21,
+            "n_docs": 12
+          },
+          "8K-16K": {
+            "nll": 5.287,
+            "ppl": 197.75,
+            "n_docs": 12
+          },
+          "16K-32K": {
+            "nll": 6.1548,
+            "ppl": 470.98,
+            "n_docs": 12
+          }
+        }
+      },
+      "mean_rel_weight_shift": 0.0
+    },
+    "SWA_4096": {
+      "all": {
+        "overall_nll": 3.6135,
+        "overall_ppl": 37.1,
+        "tok_per_sec": 14657.5,
+        "peak_vram_gb": 2.03,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.5212,
+            "ppl": 33.82,
+            "n_docs": 24
+          },
+          "2K-4K": {
+            "nll": 3.6322,
+            "ppl": 37.8,
+            "n_docs": 24
+          },
+          "4K-8K": {
+            "nll": 3.6662,
+            "ppl": 39.1,
+            "n_docs": 24
+          },
+          "8K-16K": {
+            "nll": 3.6104,
+            "ppl": 36.98,
+            "n_docs": 24
+          },
+          "16K-32K": {
+            "nll": 3.2303,
+            "ppl": 25.29,
+            "n_docs": 12
+          }
+        }
+      },
+      "zh": {
+        "overall_nll": 3.9919,
+        "overall_ppl": 54.16,
+        "tok_per_sec": 15341.6,
+        "peak_vram_gb": 2.03,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.9024,
+            "ppl": 49.52,
+            "n_docs": 12
+          },
+          "2K-4K": {
+            "nll": 3.9978,
+            "ppl": 54.48,
+            "n_docs": 12
+          },
+          "4K-8K": {
+            "nll": 4.0461,
+            "ppl": 57.17,
+            "n_docs": 12
+          },
+          "8K-16K": {
+            "nll": 3.9857,
+            "ppl": 53.82,
+            "n_docs": 12
+          }
+        }
+      },
+      "en": {
+        "overall_nll": 3.2351,
+        "overall_ppl": 25.41,
+        "tok_per_sec": 14337.8,
+        "peak_vram_gb": 2.03,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.1399,
+            "ppl": 23.1,
+            "n_docs": 12
+          },
+          "2K-4K": {
+            "nll": 3.2667,
+            "ppl": 26.22,
+            "n_docs": 12
+          },
+          "4K-8K": {
+            "nll": 3.2863,
+            "ppl": 26.75,
+            "n_docs": 12
+          },
+          "8K-16K": {
+            "nll": 3.2351,
+            "ppl": 25.41,
+            "n_docs": 12
+          },
+          "16K-32K": {
+            "nll": 3.2303,
+            "ppl": 25.29,
+            "n_docs": 12
+          }
+        }
+      },
+      "mean_rel_weight_shift": 0.0
+    },
+    "Online_TTFT_w2048_lr3e-3_1fwd": {
+      "all": {
+        "overall_nll": 3.606,
+        "overall_ppl": 36.82,
+        "tok_per_sec": 20180.3,
+        "peak_vram_gb": 2.23,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.5213,
+            "ppl": 33.83,
+            "n_docs": 24
+          },
+          "2K-4K": {
+            "nll": 3.6503,
+            "ppl": 38.49,
+            "n_docs": 24
+          },
+          "4K-8K": {
+            "nll": 3.6656,
+            "ppl": 39.08,
+            "n_docs": 24
+          },
+          "8K-16K": {
+            "nll": 3.6007,
+            "ppl": 36.62,
+            "n_docs": 24
+          },
+          "16K-32K": {
+            "nll": 3.2138,
+            "ppl": 24.87,
+            "n_docs": 12
+          }
+        }
+      },
+      "zh": {
+        "overall_nll": 3.9838,
+        "overall_ppl": 53.72,
+        "tok_per_sec": 20323.5,
+        "peak_vram_gb": 2.23,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.9026,
+            "ppl": 49.53,
+            "n_docs": 12
+          },
+          "2K-4K": {
+            "nll": 4.0115,
+            "ppl": 55.23,
+            "n_docs": 12
+          },
+          "4K-8K": {
+            "nll": 4.0408,
+            "ppl": 56.87,
+            "n_docs": 12
+          },
+          "8K-16K": {
+            "nll": 3.9687,
+            "ppl": 52.92,
+            "n_docs": 12
+          }
+        }
+      },
+      "en": {
+        "overall_nll": 3.2282,
+        "overall_ppl": 25.23,
+        "tok_per_sec": 20109.5,
+        "peak_vram_gb": 2.23,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.1401,
+            "ppl": 23.11,
+            "n_docs": 12
+          },
+          "2K-4K": {
+            "nll": 3.2891,
+            "ppl": 26.82,
+            "n_docs": 12
+          },
+          "4K-8K": {
+            "nll": 3.2904,
+            "ppl": 26.85,
+            "n_docs": 12
+          },
+          "8K-16K": {
+            "nll": 3.2327,
+            "ppl": 25.35,
+            "n_docs": 12
+          },
+          "16K-32K": {
+            "nll": 3.2138,
+            "ppl": 24.87,
+            "n_docs": 12
+          }
+        }
+      },
+      "mean_rel_weight_shift": 0.0183
+    },
+    "Online_TTFT_w2048_lr6e-3_1fwd": {
+      "all": {
+        "overall_nll": 3.6022,
+        "overall_ppl": 36.68,
+        "tok_per_sec": 20222.6,
+        "peak_vram_gb": 2.23,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.5213,
+            "ppl": 33.83,
+            "n_docs": 24
+          },
+          "2K-4K": {
+            "nll": 3.6483,
+            "ppl": 38.41,
+            "n_docs": 24
+          },
+          "4K-8K": {
+            "nll": 3.6616,
+            "ppl": 38.93,
+            "n_docs": 24
+          },
+          "8K-16K": {
+            "nll": 3.5976,
+            "ppl": 36.51,
+            "n_docs": 24
+          },
+          "16K-32K": {
+            "nll": 3.2089,
+            "ppl": 24.75,
+            "n_docs": 12
+          }
+        }
+      },
+      "zh": {
+        "overall_nll": 3.979,
+        "overall_ppl": 53.46,
+        "tok_per_sec": 20348.8,
+        "peak_vram_gb": 2.23,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.9026,
+            "ppl": 49.53,
+            "n_docs": 12
+          },
+          "2K-4K": {
+            "nll": 4.0083,
+            "ppl": 55.05,
+            "n_docs": 12
+          },
+          "4K-8K": {
+            "nll": 4.0357,
+            "ppl": 56.58,
+            "n_docs": 12
+          },
+          "8K-16K": {
+            "nll": 3.9624,
+            "ppl": 52.58,
+            "n_docs": 12
+          }
+        }
+      },
+      "en": {
+        "overall_nll": 3.2254,
+        "overall_ppl": 25.16,
+        "tok_per_sec": 20160.2,
+        "peak_vram_gb": 2.23,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.1401,
+            "ppl": 23.11,
+            "n_docs": 12
+          },
+          "2K-4K": {
+            "nll": 3.2883,
+            "ppl": 26.8,
+            "n_docs": 12
+          },
+          "4K-8K": {
+            "nll": 3.2876,
+            "ppl": 26.78,
+            "n_docs": 12
+          },
+          "8K-16K": {
+            "nll": 3.2328,
+            "ppl": 25.35,
+            "n_docs": 12
+          },
+          "16K-32K": {
+            "nll": 3.2089,
+            "ppl": 24.75,
+            "n_docs": 12
+          }
+        }
+      },
+      "mean_rel_weight_shift": 0.03527
+    },
+    "Online_TTFT_w2048_lr1e-2_1fwd": {
+      "all": {
+        "overall_nll": 3.608,
+        "overall_ppl": 36.89,
+        "tok_per_sec": 20231.6,
+        "peak_vram_gb": 2.22,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.5213,
+            "ppl": 33.83,
+            "n_docs": 24
+          },
+          "2K-4K": {
+            "nll": 3.6517,
+            "ppl": 38.54,
+            "n_docs": 24
+          },
+          "4K-8K": {
+            "nll": 3.6664,
+            "ppl": 39.11,
+            "n_docs": 24
+          },
+          "8K-16K": {
+            "nll": 3.6056,
+            "ppl": 36.8,
+            "n_docs": 24
+          },
+          "16K-32K": {
+            "nll": 3.2193,
+            "ppl": 25.01,
+            "n_docs": 12
+          }
+        }
+      },
+      "zh": {
+        "overall_nll": 3.9806,
+        "overall_ppl": 53.55,
+        "tok_per_sec": 20338.2,
+        "peak_vram_gb": 2.22,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.9026,
+            "ppl": 49.53,
+            "n_docs": 12
+          },
+          "2K-4K": {
+            "nll": 4.0092,
+            "ppl": 55.1,
+            "n_docs": 12
+          },
+          "4K-8K": {
+            "nll": 4.0369,
+            "ppl": 56.65,
+            "n_docs": 12
+          },
+          "8K-16K": {
+            "nll": 3.9648,
+            "ppl": 52.71,
+            "n_docs": 12
+          }
+        }
+      },
+      "en": {
+        "overall_nll": 3.2354,
+        "overall_ppl": 25.42,
+        "tok_per_sec": 20178.7,
+        "peak_vram_gb": 2.22,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.1401,
+            "ppl": 23.11,
+            "n_docs": 12
+          },
+          "2K-4K": {
+            "nll": 3.2941,
+            "ppl": 26.95,
+            "n_docs": 12
+          },
+          "4K-8K": {
+            "nll": 3.2959,
+            "ppl": 27.0,
+            "n_docs": 12
+          },
+          "8K-16K": {
+            "nll": 3.2464,
+            "ppl": 25.7,
+            "n_docs": 12
+          },
+          "16K-32K": {
+            "nll": 3.2193,
+            "ppl": 25.01,
+            "n_docs": 12
+          }
+        }
+      },
+      "mean_rel_weight_shift": 0.0571
+    },
+    "Online_TTFT_w4096_lr3e-3_1fwd": {
+      "all": {
+        "overall_nll": 3.5941,
+        "overall_ppl": 36.38,
+        "tok_per_sec": 11327.6,
+        "peak_vram_gb": 3.5,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.5212,
+            "ppl": 33.82,
+            "n_docs": 24
+          },
+          "2K-4K": {
+            "nll": 3.6322,
+            "ppl": 37.8,
+            "n_docs": 24
+          },
+          "4K-8K": {
+            "nll": 3.6559,
+            "ppl": 38.7,
+            "n_docs": 24
+          },
+          "8K-16K": {
+            "nll": 3.589,
+            "ppl": 36.2,
+            "n_docs": 24
+          },
+          "16K-32K": {
+            "nll": 3.193,
+            "ppl": 24.36,
+            "n_docs": 12
+          }
+        }
+      },
+      "zh": {
+        "overall_nll": 3.978,
+        "overall_ppl": 53.41,
+        "tok_per_sec": 11922.8,
+        "peak_vram_gb": 3.5,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.9024,
+            "ppl": 49.52,
+            "n_docs": 12
+          },
+          "2K-4K": {
+            "nll": 3.9978,
+            "ppl": 54.48,
+            "n_docs": 12
+          },
+          "4K-8K": {
+            "nll": 4.0358,
+            "ppl": 56.59,
+            "n_docs": 12
+          },
+          "8K-16K": {
+            "nll": 3.963,
+            "ppl": 52.62,
+            "n_docs": 12
+          }
+        }
+      },
+      "en": {
+        "overall_nll": 3.2101,
+        "overall_ppl": 24.78,
+        "tok_per_sec": 11051.7,
+        "peak_vram_gb": 3.5,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.1399,
+            "ppl": 23.1,
+            "n_docs": 12
+          },
+          "2K-4K": {
+            "nll": 3.2667,
+            "ppl": 26.23,
+            "n_docs": 12
+          },
+          "4K-8K": {
+            "nll": 3.276,
+            "ppl": 26.47,
+            "n_docs": 12
+          },
+          "8K-16K": {
+            "nll": 3.2149,
+            "ppl": 24.9,
+            "n_docs": 12
+          },
+          "16K-32K": {
+            "nll": 3.193,
+            "ppl": 24.36,
+            "n_docs": 12
+          }
+        }
+      },
+      "mean_rel_weight_shift": 0.0171
+    },
+    "Online_TTFT_w2048_lr3e-3_SHUFFLE16K": {
+      "all": {
+        "overall_nll": 3.2576,
+        "overall_ppl": 25.99,
+        "tok_per_sec": 20141.6,
+        "peak_vram_gb": 2.22,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.3911,
+            "ppl": 29.7,
+            "n_docs": 12
+          },
+          "2K-4K": {
+            "nll": 3.3142,
+            "ppl": 27.5,
+            "n_docs": 12
+          },
+          "4K-8K": {
+            "nll": 3.3096,
+            "ppl": 27.37,
+            "n_docs": 12
+          },
+          "8K-16K": {
+            "nll": 3.2618,
+            "ppl": 26.1,
+            "n_docs": 12
+          },
+          "16K-32K": {
+            "nll": 3.2188,
+            "ppl": 25.0,
+            "n_docs": 12
+          }
+        }
+      },
+      "en": {
+        "overall_nll": 3.2576,
+        "overall_ppl": 25.99,
+        "tok_per_sec": 20141.6,
+        "peak_vram_gb": 2.22,
+        "buckets": {
+          "0-2K": {
+            "nll": 3.3911,
+            "ppl": 29.7,
+            "n_docs": 12
+          },
+          "2K-4K": {
+            "nll": 3.3142,
+            "ppl": 27.5,
+            "n_docs": 12
+          },
+          "4K-8K": {
+            "nll": 3.3096,
+            "ppl": 27.37,
+            "n_docs": 12
+          },
+          "8K-16K": {
+            "nll": 3.2618,
+            "ppl": 26.1,
+            "n_docs": 12
+          },
+          "16K-32K": {
+            "nll": 3.2188,
+            "ppl": 25.0,
+            "n_docs": 12
+          }
+        }
+      },
+      "mean_rel_weight_shift": 0.0215
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "created": "2026-12-20 04:17:00",
+  "runs": {
+    "ArchA_32L640_AdamW": {
+      "run_name": "ArchA_32L640_AdamW",
+      "cfg": {
+        "vocab": 32064,
+        "d": 640,
+        "layers": 32,
+        "nh": 10,
+        "nkv": 2,
+        "inter": 2432,
+        "max_len": 4096,
+        "rope_theta": 500000.0
+      },
+      "optimizer": "adamw",
+      "total_params_M": 201.45,
+      "non_emb_params_M": 180.93,
+      "tokens_M": 599.8,
+      "elapsed_min": 171.6,
+      "avg_tok_per_sec": 58686.0,
+      "peak_vram_2048_GB": 19.35,
+      "smoke_vram_4096_bs4_GB": "OOM:CUDA out of memory. Tried to allocate 40.00 MiB. GPU 0 has a total capacity of 23.80 GiB of which 34.19 MiB is free. Process 18744 has 23.76 GiB memory in use. Of the allocated memory 23.17 GiB is allocated by PyTorch, and 154.85 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)",
+      "final_train_loss": 3.3554,
+      "max_gnorm": 10.667,
+      "mean_5_unbiased_ood_bpb": 1.3192,
+      "ood_bpb_detail": {
+        "zh_prose_c3_indep": 1.3469,
+        "zh_wiki_clean": 1.5141,
+        "zh_math_logic": 1.1274,
+        "code_modern": 1.4581,
+        "en_math": 1.1495,
+        "zh_edu_legacy_biased": 1.1723,
+        "mean_5_unbiased": 1.3192
+      },
+      "core_m2_cf_byte_pct": 14.332,
+      "core_m3_cf_pmi_pct": 7.707,
+      "m4_correct_prob_pct": 33.616,
+      "mcq_m2_detail": {
+        "cmmlu_zh": 29.17,
+        "chid_zh": 56.75,
+        "c3_zh": 33.67,
+        "ceval_zh": 26.16,
+        "arc_easy": 33.75,
+        "hellaswag": 35.0
+      },
+      "arch_score": -0.661066
+    },
+    "ArchB_24L768_AdamW": {
+      "run_name": "ArchB_24L768_AdamW",
+      "cfg": {
+        "vocab": 32064,
+        "d": 768,
+        "layers": 24,
+        "nh": 12,
+        "nkv": 4,
+        "inter": 2560,
+        "max_len": 4096,
+        "rope_theta": 500000.0
+      },
+      "optimizer": "adamw",
+      "total_params_M": 203.97,
+      "non_emb_params_M": 179.35,
+      "tokens_M": 599.8,
+      "elapsed_min": 157.3,
+      "avg_tok_per_sec": 64031.0,
+      "peak_vram_2048_GB": 16.96,
+      "smoke_vram_4096_bs4_GB": "OOM:CUDA out of memory. Tried to allocate 80.00 MiB. GPU 0 has a total capacity of 23.80 GiB of which 12.19 MiB is free. Process 23755 has 23.78 GiB memory in use. Of the allocated memory 23.24 GiB is allocated by PyTorch, and 105.51 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)",
+      "final_train_loss": 3.3146,
+      "max_gnorm": 2.545,
+      "mean_5_unbiased_ood_bpb": 1.3065,
+      "ood_bpb_detail": {
+        "zh_prose_c3_indep": 1.333,
+        "zh_wiki_clean": 1.4972,
+        "zh_math_logic": 1.1154,
+        "code_modern": 1.4481,
+        "en_math": 1.1389,
+        "zh_edu_legacy_biased": 1.1589,
+        "mean_5_unbiased": 1.3065
+      },
+      "core_m2_cf_byte_pct": 14.125,
+      "core_m3_cf_pmi_pct": 8.68,
+      "m4_correct_prob_pct": 33.842,
+      "mcq_m2_detail": {
+        "cmmlu_zh": 29.17,
+        "chid_zh": 55.75,
+        "c3_zh": 36.5,
+        "ceval_zh": 24.89,
+        "arc_easy": 34.75,
+        "hellaswag": 32.5
+      },
+      "arch_score": -0.655013
+    },
+    "ArchC_16L896_AdamW": {
+      "run_name": "ArchC_16L896_AdamW",
+      "cfg": {
+        "vocab": 32064,
+        "d": 896,
+        "layers": 16,
+        "nh": 14,
+        "nkv": 2,
+        "inter": 3392,
+        "max_len": 4096,
+        "rope_theta": 500000.0
+      },
+      "optimizer": "adamw",
+      "total_params_M": 204.0,
+      "non_emb_params_M": 175.27,
+      "tokens_M": 599.8,
+      "elapsed_min": 144.7,
+      "avg_tok_per_sec": 69539.0,
+      "peak_vram_2048_GB": 15.33,
+      "smoke_vram_4096_bs4_GB": "OOM:CUDA out of memory. Tried to allocate 1002.00 MiB. GPU 0 has a total capacity of 23.80 GiB of which 962.19 MiB is free. Process 98817 has 22.86 GiB memory in use. Of the allocated memory 22.17 GiB is allocated by PyTorch, and 255.54 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)",
+      "final_train_loss": 3.2886,
+      "max_gnorm": 2.224,
+      "mean_5_unbiased_ood_bpb": 1.2973,
+      "ood_bpb_detail": {
+        "zh_prose_c3_indep": 1.3223,
+        "zh_wiki_clean": 1.4844,
+        "zh_math_logic": 1.1057,
+        "code_modern": 1.4415,
+        "en_math": 1.1326,
+        "zh_edu_legacy_biased": 1.15,
+        "mean_5_unbiased": 1.2973
+      },
+      "core_m2_cf_byte_pct": 15.477,
+      "core_m3_cf_pmi_pct": 8.107,
+      "m4_correct_prob_pct": 34.256,
+      "mcq_m2_detail": {
+        "cmmlu_zh": 29.83,
+        "chid_zh": 58.25,
+        "c3_zh": 35.17,
+        "ceval_zh": 24.89,
+        "arc_easy": 38.5,
+        "hellaswag": 33.0
+      },
+      "arch_score": -0.643868
+    },
+    "ArchD_Winner_Muon": {
+      "run_name": "ArchD_Winner_Muon",
+      "cfg": {
+        "vocab": 32064,
+        "d": 896,
+        "layers": 16,
+        "nh": 14,
+        "nkv": 2,
+        "inter": 3392,
+        "max_len": 4096,
+        "rope_theta": 500000.0
+      },
+      "optimizer": "muon",
+      "total_params_M": 204.0,
+      "non_emb_params_M": 175.27,
+      "tokens_M": 599.8,
+      "elapsed_min": 146.1,
+      "avg_tok_per_sec": 68629.0,
+      "peak_vram_2048_GB": 14.68,
+      "smoke_vram_4096_bs4_GB": "OOM:CUDA out of memory. Tried to allocate 1002.00 MiB. GPU 0 has a total capacity of 23.80 GiB of which 170.19 MiB is free. Process 37493 has 23.63 GiB memory in use. Of the allocated memory 22.99 GiB is allocated by PyTorch, and 206.52 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)",
+      "final_train_loss": 3.2107,
+      "max_gnorm": 1.865,
+      "mean_5_unbiased_ood_bpb": 1.2699,
+      "ood_bpb_detail": {
+        "zh_prose_c3_indep": 1.2943,
+        "zh_wiki_clean": 1.4503,
+        "zh_math_logic": 1.0794,
+        "code_modern": 1.4192,
+        "en_math": 1.1062,
+        "zh_edu_legacy_biased": 1.1244,
+        "mean_5_unbiased": 1.2699
+      },
+      "core_m2_cf_byte_pct": 17.008,
+      "core_m3_cf_pmi_pct": 10.979,
+      "m4_correct_prob_pct": 34.721,
+      "mcq_m2_detail": {
+        "cmmlu_zh": 29.0,
+        "chid_zh": 61.38,
+        "c3_zh": 39.5,
+        "ceval_zh": 26.16,
+        "arc_easy": 36.75,
+        "hellaswag": 33.75
+      },
+      "arch_score": -0.621909
+    }
+  }
+}

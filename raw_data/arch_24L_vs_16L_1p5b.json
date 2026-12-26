@@ -1,0 +1,153 @@
+{
+  "created": "2026-12-22 22:41:18",
+  "data_dir": "04_final_bins_17b/stage1_base_2048",
+  "runs": {
+    "Verify_24L768_Muon_1p5B": {
+      "run_name": "Verify_24L768_Muon_1p5B",
+      "cfg": {
+        "vocab": 32064,
+        "d": 768,
+        "layers": 24,
+        "nh": 12,
+        "nkv": 4,
+        "inter": 2560,
+        "max_len": 4096,
+        "rope_theta": 500000.0
+      },
+      "optimizer": "muon",
+      "total_params_M": 203.97,
+      "non_emb_params_M": 179.35,
+      "tokens_M": 1500.0,
+      "elapsed_min": 385.2,
+      "avg_tok_per_sec": 65492.0,
+      "peak_vram_2048_GB": 15.53,
+      "smoke_vram_4096_bs4_GB": "OOM:CUDA out of memory. Tried to allocate 48.00 MiB. GPU 0 has a total capacity of 23.80 GiB of which 10.19 MiB is free. Process 109679 has 23.79 GiB memory in use. Of the allocated memory 23.28 GiB is allocated by PyTorch, and 72.17 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)",
+      "final_train_loss": 2.7972,
+      "max_gnorm": 1.531,
+      "mean_5_unbiased_ood_bpb": 1.146,
+      "ood_bpb_detail": {
+        "zh_prose_c3_indep": 1.1771,
+        "zh_wiki_clean": 1.3177,
+        "zh_math_logic": 0.9733,
+        "code_modern": 1.2952,
+        "en_math": 0.9666,
+        "zh_edu_legacy_biased": 1.0534,
+        "mean_5_unbiased": 1.146
+      },
+      "core_m2_cf_byte_pct": 20.18,
+      "core_m3_cf_pmi_pct": 10.765,
+      "m4_correct_prob_pct": 37.458,
+      "mcq_m2_detail": {
+        "cmmlu_zh": 30.25,
+        "chid_zh": 70.75,
+        "c3_zh": 38.17,
+        "ceval_zh": 24.89,
+        "arc_easy": 42.0,
+        "hellaswag": 34.75
+      },
+      "milestone_curve": [
+        {
+          "tokens_M": 600.0,
+          "step": 1144,
+          "train_loss": 3.1809,
+          "ood_bpb": 1.2527,
+          "ood_detail": {
+            "zh_prose_c3_indep": 1.2823,
+            "zh_wiki_clean": 1.436,
+            "zh_math_logic": 1.0735,
+            "code_modern": 1.3925,
+            "en_math": 1.0792,
+            "zh_edu_legacy_biased": 1.1445,
+            "mean_5_unbiased": 1.2527
+          },
+          "core_m2_pct": 16.812,
+          "core_m3_pct": 9.573,
+          "m4_prob_pct": 35.45
+        },
+        {
+          "tokens_M": 1000.0,
+          "step": 1907,
+          "train_loss": 2.8671,
+          "ood_bpb": 1.1891,
+          "ood_detail": {
+            "zh_prose_c3_indep": 1.2187,
+            "zh_wiki_clean": 1.3651,
+            "zh_math_logic": 1.012,
+            "code_modern": 1.3369,
+            "en_math": 1.0127,
+            "zh_edu_legacy_biased": 1.0906,
+            "mean_5_unbiased": 1.1891
+          },
+          "core_m2_pct": 18.803,
+          "core_m3_pct": 10.62,
+          "m4_prob_pct": 36.873
+        }
+      ],
+      "arch_score": -0.53949
+    },
+    "Verify_16L896_Muon_1p5B": {
+      "run_name": "Verify_16L896_Muon_1p5B",
+      "cfg": {
+        "vocab": 32064,
+        "d": 896,
+        "layers": 16,
+        "nh": 14,
+        "nkv": 2,
+        "inter": 3392,
+        "max_len": 4096,
+        "rope_theta": 500000.0
+      },
+      "optimizer": "muon",
+      "total_params_M": 204.0,
+      "non_emb_params_M": 175.27,
+      "tokens_M": 1500.0,
+      "elapsed_min": 355.5,
+      "avg_tok_per_sec": 71050.0,
+      "peak_vram_2048_GB": 14.68,
+      "smoke_vram_4096_bs4_GB": "OOM (recovered post-save)",
+      "final_train_loss": 2.8102,
+      "max_gnorm": 1.0,
+      "mean_5_unbiased_ood_bpb": 1.153,
+      "ood_bpb_detail": {
+        "zh_prose_c3_indep": 1.1818,
+        "zh_wiki_clean": 1.3241,
+        "zh_math_logic": 0.982,
+        "code_modern": 1.3011,
+        "en_math": 0.9761,
+        "zh_edu_legacy_biased": 1.0581,
+        "mean_5_unbiased": 1.153
+      },
+      "core_m2_cf_byte_pct": 20.436,
+      "core_m3_cf_pmi_pct": 13.114,
+      "m4_correct_prob_pct": 37.316,
+      "mcq_m2_detail": {
+        "cmmlu_zh": 30.67,
+        "chid_zh": 71.12,
+        "c3_zh": 39.17,
+        "ceval_zh": 27.0,
+        "arc_easy": 39.75,
+        "hellaswag": 34.25
+      },
+      "milestone_curve": [
+        {
+          "tokens_M": 600.0,
+          "step": 1144,
+          "ood_bpb": 1.2617,
+          "core_m2_pct": 16.29,
+          "core_m3_pct": 12.14,
+          "m4_prob_pct": 35.23
+        },
+        {
+          "tokens_M": 1000.0,
+          "step": 1907,
+          "ood_bpb": 1.1975,
+          "core_m2_pct": 19.35,
+          "core_m3_pct": 11.53,
+          "m4_prob_pct": 36.28
+        }
+      ],
+      "arch_score": -0.542188,
+      "eval_recovered_from_final_ckpt": true
+    }
+  }
+}

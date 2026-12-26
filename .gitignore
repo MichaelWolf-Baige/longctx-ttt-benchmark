@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.bin
+*.safetensors
+.env
+runs/
+checkpoints/
+data/
+models/
+figures/
+.vscode/
+.DS_Store
