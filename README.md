@@ -1,5 +1,9 @@
 # Long-Context Test-Time Training (TTT) Benchmark & Reproduction
 
+<p align="center">
+  <b>English</b> | <a href="README_zh.md">简体中文</a>
+</p>
+
 A controlled, zero-leakage reproduction and comparative study of Test-Time Training (TTT) methods for long-context language modeling on consumer dual-GPU hardware (2x RTX 3090 24GB).
 
 ## Overview
@@ -41,10 +45,12 @@ We evaluate four orthogonal TTT paradigms under a unified **dual-track experimen
 
 ```text
 longctx-ttt-benchmark/
-├── pretrain/          # 204M 2-stage WSD + Hybrid Muon pretraining script
-├── src/               # All TTT modules (V1/V2), CPT, causal verification, Track 2 & 64K memory wall scripts
-├── raw_data/          # Verified raw JSON/JSONL logs from all experiments (zero hardcoded numbers)
-├── scripts/           # Publication-grade 600-DPI PNG + Vector PDF figure generator
+├── README.md / README_zh.md   # Bilingual documentation (EN / ZH)
+├── data_pipeline/             # 16.36B pretraining corpus curation, decontamination & Gate-2 audit pipeline
+├── pretrain/                  # 204M 2-stage WSD + Hybrid Muon pretraining script
+├── src/                       # All TTT modules (V1/V2), CPT, causal verification, Track 2 & 64K memory wall scripts
+├── raw_data/                  # Verified raw JSON/JSONL logs from all experiments (zero hardcoded numbers)
+├── scripts/                   # Publication-grade 600-DPI PNG + Vector PDF figure generator
 ├── requirements.txt
 └── LICENSE
 ```

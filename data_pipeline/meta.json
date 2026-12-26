@@ -1,0 +1,9 @@
+{
+  "seq_len": 4096,
+  "num_blocks": 36466,
+  "total_tokens": 149364736,
+  "source_long_docs": 34922,
+  "eot_count": 0,
+  "pad_count": 0,
+  "elapsed_sec": 3.3
+}
