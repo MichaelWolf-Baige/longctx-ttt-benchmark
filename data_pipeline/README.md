@@ -1,5 +1,9 @@
 # V5-200M 16.36B Pretraining & Long-Context Corpus Pipeline
 
+<p align="center">
+  <b>English</b> | <a href="README_zh.md">简体中文</a> | <a href="https://huggingface.co/datasets/MichaelWolf123/v5-200m-longctx-pretrain-16p4b">Hugging Face Dataset</a> | <a href="../README.md">Back to Main README</a>
+</p>
+
 > **Hugging Face Dataset**: [MichaelWolf123/v5-200m-longctx-pretrain-16p4b](https://huggingface.co/datasets/MichaelWolf123/v5-200m-longctx-pretrain-16p4b)  
 > **Format**: Flat little-endian `uint16` token IDs (`vocab_size = 32,000`, `EOT = 0`, `PAD = 17`, **Zero-PAD**, **Zero implicit top-up**)
 

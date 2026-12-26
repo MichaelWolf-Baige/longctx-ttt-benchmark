@@ -50,8 +50,8 @@
 
 ## 预训练语料开源与数据处理全流程（Hugging Face + `data_pipeline/`）
 
-- **Hugging Face 完整二进制数据集与分词器**：https://huggingface.co/datasets/MichaelWolf123/v5-200m-longctx-pretrain-16p4b （含配套 32K `tokenizer/`、`pure_long_4096/` 149.36M 零 EOT 纯长文池、及 `04_final_bins_17b/` 16.36B 完整两阶段预训练分片）；
-- **完整数据处理流程文档**：详见 [`data_pipeline/README.md`](data_pipeline/README.md)，涵盖从原始开源语料到 16.36B 终版二进制分片的 **6 阶段端到端流水线**：
+- **Hugging Face 完整二进制数据集与分词器**：[MichaelWolf123/v5-200m-longctx-pretrain-16p4b](https://huggingface.co/datasets/MichaelWolf123/v5-200m-longctx-pretrain-16p4b)（国内镜像：[hf-mirror.com](https://hf-mirror.com/datasets/MichaelWolf123/v5-200m-longctx-pretrain-16p4b) ；含配套 32K `tokenizer/`、`pure_long_4096/` 149.36M 零 EOT 纯长文池、及 `04_final_bins_17b/` 16.36B 完整两阶段预训练分片）；
+- **完整数据处理流程文档**：详见中文版 [`data_pipeline/README_zh.md`](data_pipeline/README_zh.md)（英文版 [`data_pipeline/README.md`](data_pipeline/README.md)），涵盖从原始开源语料到 16.36B 终版二进制分片的 **6 阶段端到端流水线**：
   1. **Gate-0 候选源验货与去污染**（`v5_gate0_baseline_audit.py`）：基于 86,027 条评测 25-char 指纹实时拦截评测泄漏（压至 `0.00%`），淘汰高重复/广告软文/繁体源；
   2. **定向叙事与问答补盲**（`v5_p00_dl_narrative_qa.py`）：补充中文小说（加粗口/玄幻正则过滤）、Zhihu-KOL、COIG-CQIA 与 Firefly，清洗论坛点赞 UI 与 SEO 空格噪声；
   3. **125M@1.5B 4-Way 代理验证**（`v5_eval_8dim_probes.py`）：8 维行为探针证实 `V5-Pilot-B` 较旧版 `V4.1` 无偏 OOD BPB 降 `-0.1084`、CORE M2 涨 `+4.41%`；
