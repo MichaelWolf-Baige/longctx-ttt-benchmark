@@ -48,17 +48,16 @@
 
 ---
 
-## 预训练语料开源（Hugging Face + `data_pipeline/`）
+## 预训练语料开源与数据处理全流程（Hugging Face + `data_pipeline/`）
 
 - **Hugging Face 完整二进制数据集与分词器**：https://huggingface.co/datasets/MichaelWolf123/v5-200m-longctx-pretrain-16p4b （含配套 32K `tokenizer/`、`pure_long_4096/` 149.36M 零 EOT 纯长文池、及 `04_final_bins_17b/` 16.36B 完整两阶段预训练分片）；
-- **端到端清洗与门控审计脚本（`data_pipeline/`）**：本仓库同步开源完整构建代码与精确分桶配比：
-- **语料规模**：`16.3583B` 精确 tokens（`Stage 1 2048`: `14.3673B` / 30 shards；`Stage 2 4096`: `1.9910B` / 4 shards；Zero-PAD、零隐式补齐）；
-- **核心脚本**：
-  - `data_pipeline/v5_gate0_baseline_audit.py`：86k 评测指纹去污染与候选数据源 Gate-0 审计；
-  - `data_pipeline/v5_p00_dl_narrative_qa.py`：开源中文叙事与问答语料下载清洗；
-  - `data_pipeline/v5_p04_build_final_17b.py` & `v5_p04b_fix_stage2_econ.py`：6 大分桶配比打包与主题限流（政经占比压至 ≤24%）；
-  - `data_pipeline/v5_p05_final_bin_audit.py`：大样本解码 6 项硬门控终验（100% PASS，详见 `raw_data/v5_final_17b_gate2_audit.json`）；
-  - `data_pipeline/dataset_manifest.json` & `data_pipeline/meta.json`：16.36B 正式语料与 `pure_long_4096`（36,466 块 / 0 EOT）元数据清单。
+- **完整数据处理流程文档**：详见 [`data_pipeline/README.md`](data_pipeline/README.md)，涵盖从原始开源语料到 16.36B 终版二进制分片的 **6 阶段端到端流水线**：
+  1. **Gate-0 候选源验货与去污染**（`v5_gate0_baseline_audit.py`）：基于 86,027 条评测 25-char 指纹实时拦截评测泄漏（压至 `0.00%`），淘汰高重复/广告软文/繁体源；
+  2. **定向叙事与问答补盲**（`v5_p00_dl_narrative_qa.py`）：补充中文小说（加粗口/玄幻正则过滤）、Zhihu-KOL、COIG-CQIA 与 Firefly，清洗论坛点赞 UI 与 SEO 空格噪声；
+  3. **125M@1.5B 4-Way 代理验证**（`v5_eval_8dim_probes.py`）：8 维行为探针证实 `V5-Pilot-B` 较旧版 `V4.1` 无偏 OOD BPB 降 `-0.1084`、CORE M2 涨 `+4.41%`；
+  4. **6 大分桶主题限流与零补齐打包**（`v5_p04_build_final_17b.py` & `v5_p04b_fix_stage2_econ.py`）：按主题实时限流将政经占比压至 ≤24%，Zero-PAD 打包 `Stage 1 (14.37B, 2048)` + `Stage 2 (1.99B, 4096)`；
+  5. **Gate-2 大样本解码终验**（`v5_p05_final_bin_audit.py`）：S1 抽检 10,240 篇、S2 抽检 7,028 篇，6 项硬门控 100% PASS（见 `raw_data/v5_final_17b_gate2_audit.json`）；
+  6. **TTT 专用纯长文池抽取**（`pure_long_4096/`）：从 Stage 2 筛出单篇 `≥4096 tokens` 的连续长文 36,466 块（149.36M tokens，0 EOT、0 PAD），彻底消除跨文档快权重状态污染。
 
 ---
 

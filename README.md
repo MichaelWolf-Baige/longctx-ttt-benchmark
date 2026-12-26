@@ -41,6 +41,11 @@ We evaluate four orthogonal TTT paradigms under a unified **dual-track experimen
 | `InPlace_LaCT_Muon_c1024` | 1.66 GB / 33.6k | 1.66 GB / 20.8k | **1.66 GB** / 20.7k | **1.66 GB (-42%) / 20.8k** |
 | `Online_TTFT_1fwd` | 1.46 GB / 53.9k | 2.22 GB / 20.9k | 2.22 GB / 20.7k | **2.22 GB / 20.6k** |
 
+## Pretraining Data & Curation Pipeline
+
+- **Open-Source Dataset (Hugging Face)**: [MichaelWolf123/v5-200m-longctx-pretrain-16p4b](https://huggingface.co/datasets/MichaelWolf123/v5-200m-longctx-pretrain-16p4b) — includes the 32K `tokenizer/`, `pure_long_4096/` (149.36M zero-EOT continuous 4096-token blocks for TTT CPT), and the full 16.36B 2-stage binary shards (`04_final_bins_17b/`).
+- **Full Data Processing Documentation**: See [`data_pipeline/README.md`](data_pipeline/README.md) for the complete 6-stage pipeline (Gate-0 audit → 86k fingerprint decontamination → 125M@1.5B 4-way proxy verification → topic-capped 6-bucket packing → Gate-2 decoded audit → pure long-doc extraction).
+
 ## Repository Structure
 
 ```text
