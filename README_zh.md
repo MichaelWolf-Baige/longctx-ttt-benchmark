@@ -1,7 +1,7 @@
 # 长上下文测试时训练（TTT）基准复现与 64K 扩展分析
 
 <p align="center">
-  <a href="README.md">English</a> | <b>简体中文</b>
+  <a href="README.md">English</a> | <b>简体中文</b> | <a href="https://huggingface.co/datasets/MichaelWolf123/v5-200m-longctx-pretrain-16p4b">Hugging Face 开源预训练数据集 (16.36B Tokens)</a>
 </p>
 
 本项目在消费级双卡平台（2× RTX 3090 24GB）上，建立了严格零数据泄漏、可全链路复现的长上下文 **测试时训练（Test-Time Training, TTT）** 横向对比基准，完整开源 **204M Hybrid Muon 基座预训练代码、16.36B 语料清洗与门控审计流水线、四类代表性 TTT 算法实现、原始实测 JSON 日志及出版级图表复现脚本**。
@@ -48,9 +48,10 @@
 
 ---
 
-## 预训练语料构建与开源流水线（`data_pipeline/`）
+## 预训练语料开源（Hugging Face + `data_pipeline/`）
 
-受 GitHub 单文件体积限制，本仓库完整开源 **V5 16.36B 预训练语料与 149.36M 纯长文 CPT 池的端到端构建脚本、精确分桶配比、去污染过滤规则及 Gate-2 门控审计报告**：
+- **Hugging Face 完整二进制数据集与分词器**：https://huggingface.co/datasets/MichaelWolf123/v5-200m-longctx-pretrain-16p4b （含配套 32K `tokenizer/`、`pure_long_4096/` 149.36M 零 EOT 纯长文池、及 `04_final_bins_17b/` 16.36B 完整两阶段预训练分片）；
+- **端到端清洗与门控审计脚本（`data_pipeline/`）**：本仓库同步开源完整构建代码与精确分桶配比：
 - **语料规模**：`16.3583B` 精确 tokens（`Stage 1 2048`: `14.3673B` / 30 shards；`Stage 2 4096`: `1.9910B` / 4 shards；Zero-PAD、零隐式补齐）；
 - **核心脚本**：
   - `data_pipeline/v5_gate0_baseline_audit.py`：86k 评测指纹去污染与候选数据源 Gate-0 审计；
